@@ -19,6 +19,7 @@ Contributions welcome — open a PR.
 - [XDC Docs](https://docs.xdc.network) — Developer documentation.
 - [Public RPC](https://rpc.xinfin.network) — XDC Mainnet JSON-RPC.
 - [XDC.dev](https://www.xdc.dev) — Developer community & blog.
+- [xOneRS](https://xone.sh) — Experimental Rust execution client for XDC and Ethereum (testnet use; not a supported masternode client). Image `xonesh/xone`, BUSL-1.1.
 
 ## Oracles & Data
 - [XDChain Oracle](https://xdcoracle.ripitlabs.com) — **47 live, signed on-chain price & real-world-asset feeds** on XDC. Chainlink `AggregatorV3`-compatible + public REST API. Crypto, FX, commodities, rates (Fed Funds, SOFR, UST curve), RWA (CGO), indices (VIX). Contract [`0x17e46C96…`](https://explorer.xinfin.network/address/0x17e46C9697c99a996a4230761e73a9452E7D603E).
