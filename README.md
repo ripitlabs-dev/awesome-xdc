@@ -37,6 +37,7 @@ Contributions welcome — open a PR.
 - [XSwap](https://xspswap.finance) — decentralized exchange on XDC.
 - [Globiance](https://globiance.com) — exchange & DeFi ecosystem.
 - [Prime Numbers Finance](https://primenumbers.xyz) — DeFi & RWA on XDC.
+- [Bitpont](https://www.bitpont.com/bridge/networks/evm-50/) — USDC bridge route finder for XDC.
 
 ## Wallets
 - [XDCPay](https://chrome.google.com/webstore/detail/xdcpay) — browser extension wallet.
